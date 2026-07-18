@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zahara Quantum Limited — Last-Mile & Coastal Logistics, Mombasa</title>
+<meta name="description" content="Zahara Quantum Limited: coast-wide last-mile delivery, in-town same-day courier, and bulk materials delivery in Mombasa, Kilifi, Malindi and Ukunda.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --royal:#1a3a8f;
+    --royal-deep:#122a68;
+    --red:#d7263d;
+    --whatsapp:#25D366;
+    --ink:#14192b;
+    --ink-soft:#5a6478;
+    --line:#e4e6ee;
+    --paper:#fafafa;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Inter', system-ui, sans-serif;
+    color:var(--ink);
+    background:#fff;
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{
+    font-family:'Bricolage Grotesque', system-ui, sans-serif;
+    letter-spacing:-0.01em;
+    color:var(--royal-deep);
+  }
+  .mono{ font-family:'JetBrains Mono', ui-monospace, monospace; }
+  a{color:inherit; text-decoration:none;}
+  .wrap{max-width:1040px; margin:0 auto; padding:0 24px;}
+  section{padding:80px 0;}
+  @media (max-width:640px){ section{padding:56px 0;} }
+
+  .zmark{width:36px; height:36px; flex-shrink:0;}
+  .zmark svg{width:100%; height:100%; display:block;}
+
+  /* ---------- Header ---------- */
+  header{
+    position:sticky; top:0; z-index:50;
+    background:rgba(255,255,255,0.95);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-row{display:flex; align-items:center; justify-content:space-between; height:76px;}
+  .brand{display:flex; align-items:center; gap:12px;}
+  .brand-name{font-weight:700; font-size:1.02rem; display:block;}
+  .brand-tag{font-size:0.7rem; color:var(--ink-soft); letter-spacing:0.03em;}
+  nav.links{display:none; gap:30px; font-weight:500; font-size:0.94rem;}
+  nav.links a{color:var(--ink-soft);}
+  nav.links a:hover{color:var(--royal);}
+  @media (min-width:820px){ nav.links{display:flex;} }
+
+  .btn{
+    display:inline-flex; align-items:center; gap:8px;
+    padding:12px 22px; border-radius:8px;
+    font-weight:600; font-size:0.92rem;
+    border:1.5px solid transparent;
+  }
+  .btn-primary{background:var(--red); color:#fff;}
+  .btn-primary:hover{background:#bd1f33;}
+  .btn-outline{border-color:var(--line); color:var(--royal-deep);}
+  .btn-outline:hover{border-color:var(--royal);}
+  .btn-outline-inverse{border-color:rgba(255,255,255,0.5); color:#fff;}
+  .btn-outline-inverse:hover{border-color:#fff;}
+
+  /* ---------- Hero ---------- */
+  .hero{background:var(--royal-deep); color:#fff;}
+  .hero-grid{display:grid; gap:44px; align-items:center;}
+  @media (min-width:880px){ .hero-grid{grid-template-columns:1.05fr 0.95fr;} }
+  .hero .eyebrow{
+    font-size:0.76rem; font-weight:600; letter-spacing:0.08em; text-transform:uppercase;
+    color:#a9bde8; margin-bottom:18px; display:block;
+  }
+  .hero h1{
+    font-size:clamp(2rem, 4.6vw, 3.1rem);
+    font-weight:700; line-height:1.1; color:#fff;
+    margin-bottom:18px;
+  }
+  .hero h1 span{color:var(--red);}
+  .hero p{font-size:1.04rem; color:#cdd8f0; max-width:44ch; margin-bottom:30px;}
+  .hero-actions{display:flex; flex-wrap:wrap; gap:14px;}
+
+  .hero-art{display:flex; justify-content:center;}
+  .hero-art svg{width:100%; max-width:340px; height:auto;}
+
+  /* ---------- Section heading ---------- */
+  .kicker{
+    font-size:0.76rem; font-weight:700; letter-spacing:0.09em; text-transform:uppercase;
+    color:var(--red); margin-bottom:10px; display:block;
+  }
+  h2{font-size:clamp(1.6rem, 3vw, 2.1rem); margin-bottom:12px; max-width:24ch;}
+  .lead{color:var(--ink-soft); max-width:54ch; margin-bottom:44px;}
+
+  /* ---------- Services ---------- */
+  .services{display:grid; gap:1px; background:var(--line); border:1px solid var(--line); border-radius:12px; overflow:hidden;}
+  @media (min-width:760px){ .services{grid-template-columns:repeat(3,1fr);} }
+  .service{background:#fff; padding:30px 26px;}
+  .service-icon{width:38px; height:38px; margin-bottom:18px;}
+  .service-icon svg{width:100%; height:100%;}
+  .service h3{font-size:1.08rem; margin-bottom:8px;}
+  .service p{color:var(--ink-soft); font-size:0.94rem;}
+
+  /* ---------- Routes ---------- */
+  .route-list{border:1px solid var(--line); border-radius:12px; overflow:hidden; background:#fff;}
+  .route-row{
+    display:flex; justify-content:space-between; align-items:center; gap:16px;
+    padding:18px 24px;
+    border-bottom:1px solid var(--line);
+  }
+  .route-row:last-child{border-bottom:none;}
+  .route-from-to{font-weight:600; font-size:0.98rem;}
+  .route-from-to .arrow{color:var(--ink-soft); font-weight:400; margin:0 6px;}
+  .route-time{
+    font-family:'JetBrains Mono', monospace; font-size:0.78rem; font-weight:500;
+    color:var(--royal-deep); background:#eef2fb; padding:6px 12px; border-radius:6px;
+    white-space:nowrap;
+  }
+  .route-note{
+    margin-top:18px;
+    font-size:0.9rem; color:var(--ink-soft);
+  }
+
+  /* ---------- Promise ---------- */
+  .promise-grid{display:grid; gap:28px; grid-template-columns:1fr;}
+  @media (min-width:700px){ .promise-grid{grid-template-columns:repeat(4,1fr);} }
+  .promise{border-top:2px solid var(--royal); padding-top:16px;}
+  .promise h4{font-size:1rem; margin-bottom:6px; color:var(--ink);}
+  .promise p{font-size:0.9rem; color:var(--ink-soft);}
+
+  /* ---------- How to order ---------- */
+  .order-step{
+    display:grid; grid-template-columns:auto 1fr; gap:22px;
+    padding:24px 0; border-bottom:1px solid var(--line);
+  }
+  .order-step:first-child{padding-top:0;}
+  .order-step:last-child{border-bottom:none; padding-bottom:0;}
+  .step-num{
+    font-family:'Bricolage Grotesque', sans-serif; font-weight:700; font-size:1.1rem;
+    color:var(--royal); width:38px; height:38px; border-radius:50%;
+    border:1.5px solid var(--royal);
+    display:flex; align-items:center; justify-content:center; flex-shrink:0;
+  }
+  .order-step h4{font-size:1.05rem; margin-bottom:6px;}
+  .order-step p{color:var(--ink-soft); font-size:0.94rem;}
+
+  /* ---------- CTA ---------- */
+  .cta{background:var(--royal-deep); color:#fff; border-radius:16px; padding:52px 32px; text-align:center;}
+  .cta h2{color:#fff; margin:0 auto 12px;}
+  .cta p{color:#cdd8f0; max-width:44ch; margin:0 auto 28px;}
+  .cta-actions{display:flex; flex-wrap:wrap; gap:14px; justify-content:center;}
+
+  /* ---------- Contact ---------- */
+  .contact-grid{display:grid; gap:1px; background:var(--line); border:1px solid var(--line); border-radius:12px; overflow:hidden;}
+  @media (min-width:760px){ .contact-grid{grid-template-columns:repeat(3,1fr);} }
+  .contact-item{background:#fff; padding:24px 26px;}
+  .contact-item .c-lbl{font-size:0.72rem; font-weight:700; letter-spacing:0.05em; text-transform:uppercase; color:var(--ink-soft); margin-bottom:8px; display:block;}
+  .contact-item .c-val{font-size:1.1rem; font-weight:600; color:var(--royal-deep);}
+  .contact-item a.c-val:hover{color:var(--red);}
+
+  /* ---------- Footer ---------- */
+  footer{border-top:1px solid var(--line); padding:36px 0;}
+  .foot-row{display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:16px;}
+  .foot-brand{display:flex; align-items:center; gap:10px; color:var(--ink-soft); font-size:0.88rem;}
+  footer .foot-links{display:flex; gap:20px; font-size:0.88rem; color:var(--ink-soft);}
+  footer .foot-links a:hover{color:var(--royal);}
+
+  /* ---------- Floating WhatsApp ---------- */
+  .float-wa{
+    position:fixed; right:20px; bottom:20px; z-index:60;
+    width:52px; height:52px; border-radius:50%;
+    background:var(--whatsapp);
+    display:flex; align-items:center; justify-content:center;
+    box-shadow:0 8px 20px -6px rgba(37,211,102,0.55);
+  }
+  .wa-icon{width:16px; height:16px; flex-shrink:0;}
+
+  @media (prefers-reduced-motion: reduce){ *{scroll-behavior:auto !important;} }
+</style>
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+  <div class="wrap nav-row">
+    <a href="#top" class="brand">
+      <span class="zmark">
+        <svg viewBox="0 0 40 40" fill="none">
+          <rect width="40" height="40" rx="9" fill="#1a3a8f"/>
+          <path d="M11 12H29L15 28H29" stroke="#ffffff" stroke-width="3.4" stroke-linecap="square" stroke-linejoin="miter"/>
+          <circle cx="29" cy="12" r="3" fill="#d7263d"/>
+        </svg>
+      </span>
+      <span>
+        <span class="brand-name">Zahara Quantum</span>
+        <span class="brand-tag">Last-Mile &amp; Coastal Logistics</span>
+      </span>
+    </a>
+    <nav class="links">
+      <a href="#services">Services</a>
+      <a href="#routes">Routes</a>
+      <a href="#order">How to Order</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-primary" href="https://wa.me/254725358810" target="_blank" rel="noopener">
+      <svg class="wa-icon" viewBox="0 0 24 24" fill="none"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.3A10 10 0 1 0 12 2Z" stroke="#fff" stroke-width="1.7" stroke-linejoin="round"/><path d="M8.5 8.7c.2-.5.5-.5.7-.5h.5c.2 0 .4 0 .6.5.2.5.6 1.4.6 1.5.1.1.1.3 0 .4-.1.2-.2.3-.3.4l-.4.5c-.1.1-.2.3-.1.5.2.4.7 1.1 1.4 1.7.9.8 1.6 1 1.8 1.1.2.1.4.1.5-.1l.6-.7c.2-.2.3-.2.5-.1l1.4.7c.2.1.4.2.4.3.1.2.1.9-.2 1.3-.3.5-1.3 1-1.8 1-.5 0-1.6-.2-3-1.4-1.9-1.6-3.1-3.4-3.2-3.6-.1-.2-.9-1.2-.9-2.3 0-1.1.6-1.7.8-1.9Z" fill="#fff"/></svg>
+      WhatsApp
+    </a>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Coast-wide · 7 Days a Week</span>
+      <h1>Every parcel,<br>on <span>promise.</span></h1>
+      <p>Last-mile delivery, in-town same-day courier, and bulk materials for builders &mdash; across Mombasa, Kilifi, Malindi and Ukunda.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://wa.me/254725358810" target="_blank" rel="noopener">
+          <svg class="wa-icon" viewBox="0 0 24 24" fill="none"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.3A10 10 0 1 0 12 2Z" stroke="#fff" stroke-width="1.7" stroke-linejoin="round"/><path d="M8.5 8.7c.2-.5.5-.5.7-.5h.5c.2 0 .4 0 .6.5.2.5.6 1.4.6 1.5.1.1.1.3 0 .4-.1.2-.2.3-.3.4l-.4.5c-.1.1-.2.3-.1.5.2.4.7 1.1 1.4 1.7.9.8 1.6 1 1.8 1.1.2.1.4.1.5-.1l.6-.7c.2-.2.3-.2.5-.1l1.4.7c.2.1.4.2.4.3.1.2.1.9-.2 1.3-.3.5-1.3 1-1.8 1-.5 0-1.6-.2-3-1.4-1.9-1.6-3.1-3.4-3.2-3.6-.1-.2-.9-1.2-.9-2.3 0-1.1.6-1.7.8-1.9Z" fill="#fff"/></svg>
+          Order via WhatsApp
+        </a>
+        <a class="btn btn-outline-inverse" href="tel:+254725358810">Call 0725 358810</a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <svg viewBox="0 0 260 160" fill="none">
+        <!-- road -->
+        <line x1="0" y1="140" x2="260" y2="140" stroke="#2a4aa0" stroke-width="1.5"/>
+        <!-- cargo box -->
+        <rect x="22" y="54" width="116" height="60" rx="3" stroke="#ffffff" stroke-width="2.6"/>
+        <line x1="22" y1="72" x2="138" y2="72" stroke="#ffffff" stroke-width="1.4" opacity="0.35"/>
+        <line x1="22" y1="90" x2="138" y2="90" stroke="#ffffff" stroke-width="1.4" opacity="0.35"/>
+        <line x1="80" y1="54" x2="80" y2="114" stroke="#ffffff" stroke-width="1.4" opacity="0.5"/>
+        <rect x="27" y="98" width="9" height="10" rx="1.5" fill="#d7263d"/>
+        <!-- cab -->
+        <path d="M138 114V78h22l22 20v16Z" stroke="#ffffff" stroke-width="2.6" stroke-linejoin="round"/>
+        <rect x="146" y="86" width="16" height="14" rx="1.5" stroke="#ffffff" stroke-width="2"/>
+        <!-- wheels -->
+        <circle cx="60" cy="122" r="13" stroke="#ffffff" stroke-width="2.6"/>
+        <circle cx="60" cy="122" r="3.5" fill="#ffffff"/>
+        <circle cx="160" cy="122" r="13" stroke="#ffffff" stroke-width="2.6"/>
+        <circle cx="160" cy="122" r="3.5" fill="#ffffff"/>
+        <!-- motion lines -->
+        <line x1="196" y1="88" x2="222" y2="88" stroke="#a9bde8" stroke-width="2" stroke-linecap="round"/>
+        <line x1="200" y1="100" x2="230" y2="100" stroke="#a9bde8" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section id="services">
+  <div class="wrap">
+    <span class="kicker">What We Move</span>
+    <h2>Three ways we keep things moving.</h2>
+    <p class="lead">From a single parcel across town to a full lorry load for a building site.</p>
+    <div class="services">
+      <div class="service">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M3 12h13M11 6l5 6-5 6" stroke="#1a3a8f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 12h5" stroke="#1a3a8f" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Last-Mile Delivery</h3>
+        <p>Runs connecting Mombasa to Kilifi, Malindi and Ukunda, with return service both ways.</p>
+      </div>
+      <div class="service">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#1a3a8f" stroke-width="2"/><path d="M12 7v5l3.5 2" stroke="#1a3a8f" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        <h3>In-Town Same-Day</h3>
+        <p>Instant delivery across Mombasa, for businesses and individuals.</p>
+      </div>
+      <div class="service">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M4 18h16M4 18l2-8h12l2 8M8 10V6h8v4" stroke="#1a3a8f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Bulk Materials</h3>
+        <p>Sand, ballast and stones delivered to builders, in any quantity.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ROUTES ================= -->
+<section id="routes" style="background:var(--paper);">
+  <div class="wrap">
+    <span class="kicker">Coverage</span>
+    <h2>Where we run.</h2>
+    <p class="lead">Coast-wide, with return service on every route.</p>
+    <div class="route-list">
+      <div class="route-row">
+        <span class="route-from-to">Mombasa <span class="arrow">&rarr;</span> Kilifi</span>
+        <span class="route-time">Next-day, before noon</span>
+      </div>
+      <div class="route-row">
+        <span class="route-from-to">Mombasa <span class="arrow">&rarr;</span> Malindi</span>
+        <span class="route-time">Next-day, before noon</span>
+      </div>
+      <div class="route-row">
+        <span class="route-from-to">Mombasa <span class="arrow">&rarr;</span> Ukunda</span>
+        <span class="route-time">Next-day, before noon</span>
+      </div>
+      <div class="route-row">
+        <span class="route-from-to">In-Town <span class="arrow">&middot;</span> Mombasa</span>
+        <span class="route-time">Same-day</span>
+      </div>
+    </div>
+    <p class="route-note">Return service runs on all routes. Deliveries to Kilifi, Malindi and Ukunda are received at our office in town; in-town Mombasa deliveries go straight to your door.</p>
+  </div>
+</section>
+
+<!-- ================= PROMISE ================= -->
+<section>
+  <div class="wrap">
+    <span class="kicker">The Promise</span>
+    <h2>Safety and speed, on every run.</h2>
+    <div class="promise-grid">
+      <div class="promise">
+        <h4>Same-day in town</h4>
+        <p>Ordered in Mombasa, delivered the same day.</p>
+      </div>
+      <div class="promise">
+        <h4>Next-day elsewhere</h4>
+        <p>Other towns receive delivery before noon.</p>
+      </div>
+      <div class="promise">
+        <h4>Pay on order</h4>
+        <p>Settle when you place the order.</p>
+      </div>
+      <div class="promise">
+        <h4>Safety &amp; speed</h4>
+        <p>Our core promise on every route.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= HOW TO ORDER ================= -->
+<section id="order" style="background:var(--paper);">
+  <div class="wrap" style="max-width:760px;">
+    <span class="kicker">How To Order</span>
+    <h2>Three steps to get moving.</h2>
+    <div class="order-step">
+      <div class="step-num">1</div>
+      <div>
+        <h4>Send your order</h4>
+        <p>WhatsApp, text, or call &mdash; tell us what's moving, from where, to where.</p>
+      </div>
+    </div>
+    <div class="order-step">
+      <div class="step-num">2</div>
+      <div>
+        <h4>Get it to us</h4>
+        <p>Drop it at our offices, or call us if you can't make it &mdash; we'll arrange collection.</p>
+      </div>
+    </div>
+    <div class="order-step">
+      <div class="step-num">3</div>
+      <div>
+        <h4>Pay and we deliver</h4>
+        <p>Need a consultation first? Call the same number.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section>
+  <div class="wrap">
+    <div class="cta">
+      <h2>Ready to send something?</h2>
+      <p>One message sets the route in motion.</p>
+      <div class="cta-actions">
+        <a class="btn btn-primary" href="https://wa.me/254725358810" target="_blank" rel="noopener">
+          <svg class="wa-icon" viewBox="0 0 24 24" fill="none"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.3A10 10 0 1 0 12 2Z" stroke="#fff" stroke-width="1.7" stroke-linejoin="round"/><path d="M8.5 8.7c.2-.5.5-.5.7-.5h.5c.2 0 .4 0 .6.5.2.5.6 1.4.6 1.5.1.1.1.3 0 .4-.1.2-.2.3-.3.4l-.4.5c-.1.1-.2.3-.1.5.2.4.7 1.1 1.4 1.7.9.8 1.6 1 1.8 1.1.2.1.4.1.5-.1l.6-.7c.2-.2.3-.2.5-.1l1.4.7c.2.1.4.2.4.3.1.2.1.9-.2 1.3-.3.5-1.3 1-1.8 1-.5 0-1.6-.2-3-1.4-1.9-1.6-3.1-3.4-3.2-3.6-.1-.2-.9-1.2-.9-2.3 0-1.1.6-1.7.8-1.9Z" fill="#fff"/></svg>
+          Order via WhatsApp
+        </a>
+        <a class="btn btn-outline-inverse" href="tel:+254725358810">Call 0725 358810</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" style="background:var(--paper);">
+  <div class="wrap">
+    <span class="kicker">Contact</span>
+    <h2>Talk to dispatch.</h2>
+    <div class="contact-grid">
+      <div class="contact-item">
+        <span class="c-lbl">Phone / WhatsApp</span>
+        <a class="c-val" href="tel:+254725358810">0725 358810</a>
+      </div>
+      <div class="contact-item">
+        <span class="c-lbl">Email</span>
+        <a class="c-val" href="mailto:zaharaltdmsa@gmail.com" style="font-size:0.98rem;">zaharaltdmsa@gmail.com</a>
+      </div>
+      <div class="contact-item">
+        <span class="c-lbl">Based In</span>
+        <span class="c-val">Mombasa, Kenya</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="wrap foot-row">
+    <div class="foot-brand">
+      <span class="zmark" style="width:26px; height:26px;">
+        <svg viewBox="0 0 40 40" fill="none">
+          <rect width="40" height="40" rx="9" fill="#1a3a8f"/>
+          <path d="M11 12H29L15 28H29" stroke="#ffffff" stroke-width="3.4" stroke-linecap="square" stroke-linejoin="miter"/>
+          <circle cx="29" cy="12" r="3" fill="#d7263d"/>
+        </svg>
+      </span>
+      <span>Zahara Quantum Limited &mdash; Mombasa, Kenya</span>
+    </div>
+    <div class="foot-links">
+      <a href="#services">Services</a>
+      <a href="#routes">Routes</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= FLOATING WHATSAPP ================= -->
+<a class="float-wa" href="https://wa.me/254725358810" target="_blank" rel="noopener" aria-label="Order via WhatsApp">
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+    <path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.3A10 10 0 1 0 12 2Z" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/>
+    <path d="M8.5 8.7c.2-.5.5-.5.7-.5h.5c.2 0 .4 0 .6.5.2.5.6 1.4.6 1.5.1.1.1.3 0 .4-.1.2-.2.3-.3.4l-.4.5c-.1.1-.2.3-.1.5.2.4.7 1.1 1.4 1.7.9.8 1.6 1 1.8 1.1.2.1.4.1.5-.1l.6-.7c.2-.2.3-.2.5-.1l1.4.7c.2.1.4.2.4.3.1.2.1.9-.2 1.3-.3.5-1.3 1-1.8 1-.5 0-1.6-.2-3-1.4-1.9-1.6-3.1-3.4-3.2-3.6-.1-.2-.9-1.2-.9-2.3 0-1.1.6-1.7.8-1.9Z" fill="#fff"/>
+  </svg>
+</a>
+
+</body>
+</html>
