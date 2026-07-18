@@ -4,7 +4,17 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Zahara Quantum Limited — Last-Mile & Coastal Logistics, Mombasa</title>
-<meta name="description" content="Zahara Quantum Limited: coast-wide last-mile delivery, in-town same-day courier, and bulk materials delivery in Mombasa, Kilifi, Malindi and Ukunda.">
+<meta name="description" content="Zahara Quantum Limited: coast-wide last-mile delivery and in-town same-day courier across Mombasa, Kilifi, Watamu, Malindi, Ukunda and the centres along the way.">
+
+<!-- Favicon (Z monogram) -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%231a3a8f'/%3E%3Cpath d='M11 12H29L15 28H29' stroke='white' stroke-width='3.4' stroke-linecap='square' stroke-linejoin='miter'/%3E%3Ccircle cx='29' cy='12' r='3' fill='%23d7263d'/%3E%3C/svg%3E">
+
+<!-- Social share preview: replace the domain below with your live Cloudflare Pages / custom domain once deployed -->
+<meta property="og:title" content="Zahara Quantum Limited — Last-Mile & Coastal Logistics">
+<meta property="og:description" content="Same-day in-town courier and next-day coastal delivery across Mombasa, Kilifi, Watamu, Malindi, Ukunda and the centres along the way.">
+<meta property="og:image" content="https://YOUR-DOMAIN-HERE/social-preview.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
@@ -180,6 +190,54 @@
     box-shadow:0 8px 20px -6px rgba(37,211,102,0.55);
   }
   .wa-icon{width:16px; height:16px; flex-shrink:0;}
+  @media (max-width:760px){ .float-wa{bottom:74px;} }
+
+  /* ---------- Social icons ---------- */
+  .social-row{display:none; align-items:center; gap:10px;}
+  @media (min-width:820px){ .social-row{display:flex;} }
+  .social-icon{
+    height:40px; border-radius:999px;
+    display:inline-flex; align-items:center; gap:8px;
+    padding:0 16px 0 12px;
+    border:none; color:#fff;
+    font-size:0.86rem; font-weight:600;
+    transition:transform .15s ease, box-shadow .15s ease;
+  }
+  .social-icon:hover{transform:translateY(-2px);}
+  .social-icon svg{width:18px; height:18px; flex-shrink:0;}
+  .social-icon.fb{background:#1877F2; box-shadow:0 4px 12px -4px rgba(24,119,242,0.6);}
+  .social-icon.tiktok{background:#000; box-shadow:0 4px 12px -4px rgba(0,0,0,0.5);}
+
+  /* ---------- Sticky social panel ---------- */
+  .social-panel{
+    position:fixed; z-index:55;
+    right:16px; top:50%; transform:translateY(-50%);
+    display:flex; flex-direction:column; align-items:flex-end; gap:12px;
+  }
+  .social-panel a{
+    height:50px; border-radius:999px;
+    display:inline-flex; align-items:center; gap:10px;
+    padding:0 20px 0 14px;
+    color:#fff; border:none;
+    font-size:0.92rem; font-weight:600; white-space:nowrap;
+    transition:transform .15s ease;
+  }
+  .social-panel a:hover{transform:translateY(-2px) scale(1.02);}
+  .social-panel a.fb{background:#1877F2; box-shadow:0 8px 20px -8px rgba(24,119,242,0.7);}
+  .social-panel a.tiktok{background:#000; box-shadow:0 8px 20px -8px rgba(0,0,0,0.6);}
+  .social-panel svg{width:24px; height:24px; flex-shrink:0;}
+  @media (max-width:760px){
+    .social-panel{
+      right:auto; left:0; top:auto; bottom:0; transform:none;
+      flex-direction:row; width:100%; justify-content:center;
+      align-items:stretch; gap:0; background:#fff; border-top:1px solid var(--line);
+      padding:0;
+    }
+    .social-panel a{
+      box-shadow:none !important; border-radius:0; flex:1;
+      justify-content:center; padding:14px 0;
+    }
+  }
 
   @media (prefers-reduced-motion: reduce){ *{scroll-behavior:auto !important;} }
 </style>
@@ -208,6 +266,16 @@
       <a href="#order">How to Order</a>
       <a href="#contact">Contact</a>
     </nav>
+    <div class="social-row">
+      <a class="social-icon fb" href="https://www.facebook.com/share/1ExMZxRSA2/" target="_blank" rel="noopener" aria-label="Facebook">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M14 9h3V6h-3c-1.7 0-3 1.3-3 3v2H9v3h2v6h3v-6h3l1-3h-4V9c0-.6.4-1 1-1Z" fill="currentColor"/></svg>
+        Facebook
+      </a>
+      <a class="social-icon tiktok" href="https://www.tiktok.com/@zaharaparcels1" target="_blank" rel="noopener" aria-label="TikTok">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M16 3c.3 1.9 1.5 3.3 3.3 3.6v2.5c-1.2 0-2.4-.4-3.3-1v6.4c0 3-2.4 5.5-5.4 5.5S5.2 17.5 5.2 14.5c0-2.9 2.2-5.2 5-5.4v2.6c-1.3.2-2.3 1.3-2.3 2.7 0 1.5 1.2 2.7 2.7 2.7s2.8-1.2 2.8-2.7V3H16Z" fill="currentColor"/></svg>
+        TikTok
+      </a>
+    </div>
     <a class="btn btn-primary" href="https://wa.me/254725358810" target="_blank" rel="noopener">
       <svg class="wa-icon" viewBox="0 0 24 24" fill="none"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.3A10 10 0 1 0 12 2Z" stroke="#fff" stroke-width="1.7" stroke-linejoin="round"/><path d="M8.5 8.7c.2-.5.5-.5.7-.5h.5c.2 0 .4 0 .6.5.2.5.6 1.4.6 1.5.1.1.1.3 0 .4-.1.2-.2.3-.3.4l-.4.5c-.1.1-.2.3-.1.5.2.4.7 1.1 1.4 1.7.9.8 1.6 1 1.8 1.1.2.1.4.1.5-.1l.6-.7c.2-.2.3-.2.5-.1l1.4.7c.2.1.4.2.4.3.1.2.1.9-.2 1.3-.3.5-1.3 1-1.8 1-.5 0-1.6-.2-3-1.4-1.9-1.6-3.1-3.4-3.2-3.6-.1-.2-.9-1.2-.9-2.3 0-1.1.6-1.7.8-1.9Z" fill="#fff"/></svg>
       WhatsApp
@@ -221,7 +289,7 @@
     <div>
       <span class="eyebrow">Coast-wide · 7 Days a Week</span>
       <h1>Every parcel,<br>on <span>promise.</span></h1>
-      <p>Last-mile delivery, in-town same-day courier, and bulk materials for builders &mdash; across Mombasa, Kilifi, Malindi and Ukunda.</p>
+      <p>Last-mile delivery and in-town same-day courier &mdash; connecting businesses and individuals to keep life and enterprise moving, across Mombasa, Kilifi, Watamu, Malindi, Ukunda and the centres along the way.</p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="https://wa.me/254725358810" target="_blank" rel="noopener">
           <svg class="wa-icon" viewBox="0 0 24 24" fill="none"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.3A10 10 0 1 0 12 2Z" stroke="#fff" stroke-width="1.7" stroke-linejoin="round"/><path d="M8.5 8.7c.2-.5.5-.5.7-.5h.5c.2 0 .4 0 .6.5.2.5.6 1.4.6 1.5.1.1.1.3 0 .4-.1.2-.2.3-.3.4l-.4.5c-.1.1-.2.3-.1.5.2.4.7 1.1 1.4 1.7.9.8 1.6 1 1.8 1.1.2.1.4.1.5-.1l.6-.7c.2-.2.3-.2.5-.1l1.4.7c.2.1.4.2.4.3.1.2.1.9-.2 1.3-.3.5-1.3 1-1.8 1-.5 0-1.6-.2-3-1.4-1.9-1.6-3.1-3.4-3.2-3.6-.1-.2-.9-1.2-.9-2.3 0-1.1.6-1.7.8-1.9Z" fill="#fff"/></svg>
@@ -268,7 +336,7 @@
           <svg viewBox="0 0 24 24" fill="none"><path d="M3 12h13M11 6l5 6-5 6" stroke="#1a3a8f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 12h5" stroke="#1a3a8f" stroke-width="2" stroke-linecap="round"/></svg>
         </div>
         <h3>Last-Mile Delivery</h3>
-        <p>Runs connecting Mombasa to Kilifi, Malindi and Ukunda, with return service both ways.</p>
+        <p>Runs connecting Mombasa to Kilifi, Watamu, Malindi and Ukunda &mdash; and the centres along the way &mdash; with return service both ways.</p>
       </div>
       <div class="service">
         <div class="service-icon">
@@ -300,6 +368,10 @@
         <span class="route-time">Next-day, before noon</span>
       </div>
       <div class="route-row">
+        <span class="route-from-to">Mombasa <span class="arrow">&rarr;</span> Watamu</span>
+        <span class="route-time">Next-day, before noon</span>
+      </div>
+      <div class="route-row">
         <span class="route-from-to">Mombasa <span class="arrow">&rarr;</span> Malindi</span>
         <span class="route-time">Next-day, before noon</span>
       </div>
@@ -312,7 +384,7 @@
         <span class="route-time">Same-day</span>
       </div>
     </div>
-    <p class="route-note">Return service runs on all routes. Deliveries to Kilifi, Malindi and Ukunda are received at our office in town; in-town Mombasa deliveries go straight to your door.</p>
+    <p class="route-note">We also deliver to the centres along the way to each destination. Return service runs on all routes; deliveries to towns outside Mombasa are received at our office there, while in-town deliveries go straight to your door.</p>
   </div>
 </section>
 
@@ -403,8 +475,9 @@
         <a class="c-val" href="mailto:zaharaltdmsa@gmail.com" style="font-size:0.98rem;">zaharaltdmsa@gmail.com</a>
       </div>
       <div class="contact-item">
-        <span class="c-lbl">Based In</span>
-        <span class="c-val">Mombasa, Kenya</span>
+        <span class="c-lbl">Office</span>
+        <span class="c-val" style="font-size:0.98rem; font-weight:600; display:block;">Mwembe Tayari Road, Mombasa</span>
+        <span style="font-size:0.86rem; color:var(--ink-soft);">Next to Coast Bus Booking Office &amp; Istiqama Driving School</span>
       </div>
     </div>
   </div>
@@ -431,6 +504,18 @@
   </div>
 </footer>
 
+<!-- ================= SOCIAL PANEL ================= -->
+<div class="social-panel">
+  <a class="fb" href="https://www.facebook.com/share/1ExMZxRSA2/" target="_blank" rel="noopener" aria-label="Facebook">
+    <svg viewBox="0 0 24 24" fill="none"><path d="M14 9h3V6h-3c-1.7 0-3 1.3-3 3v2H9v3h2v6h3v-6h3l1-3h-4V9c0-.6.4-1 1-1Z" fill="currentColor"/></svg>
+    Facebook
+  </a>
+  <a class="tiktok" href="https://www.tiktok.com/@zaharaparcels1" target="_blank" rel="noopener" aria-label="TikTok">
+    <svg viewBox="0 0 24 24" fill="none"><path d="M16 3c.3 1.9 1.5 3.3 3.3 3.6v2.5c-1.2 0-2.4-.4-3.3-1v6.4c0 3-2.4 5.5-5.4 5.5S5.2 17.5 5.2 14.5c0-2.9 2.2-5.2 5-5.4v2.6c-1.3.2-2.3 1.3-2.3 2.7 0 1.5 1.2 2.7 2.7 2.7s2.8-1.2 2.8-2.7V3H16Z" fill="currentColor"/></svg>
+    TikTok
+  </a>
+</div>
+
 <!-- ================= FLOATING WHATSAPP ================= -->
 <a class="float-wa" href="https://wa.me/254725358810" target="_blank" rel="noopener" aria-label="Order via WhatsApp">
   <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
@@ -438,6 +523,13 @@
     <path d="M8.5 8.7c.2-.5.5-.5.7-.5h.5c.2 0 .4 0 .6.5.2.5.6 1.4.6 1.5.1.1.1.3 0 .4-.1.2-.2.3-.3.4l-.4.5c-.1.1-.2.3-.1.5.2.4.7 1.1 1.4 1.7.9.8 1.6 1 1.8 1.1.2.1.4.1.5-.1l.6-.7c.2-.2.3-.2.5-.1l1.4.7c.2.1.4.2.4.3.1.2.1.9-.2 1.3-.3.5-1.3 1-1.8 1-.5 0-1.6-.2-3-1.4-1.9-1.6-3.1-3.4-3.2-3.6-.1-.2-.9-1.2-.9-2.3 0-1.1.6-1.7.8-1.9Z" fill="#fff"/>
   </svg>
 </a>
+
+<!-- ================= ANALYTICS =================
+  Cloudflare Web Analytics (free, no cookies, no consent banner needed).
+  Once your site is on Cloudflare Pages: dashboard → Analytics & Logs → Web Analytics →
+  "Add a site" → copy the token it gives you into data-cf-beacon below.
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "YOUR-TOKEN-HERE"}'></script>
+-->
 
 </body>
 </html>
